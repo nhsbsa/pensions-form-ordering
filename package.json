@@ -1,6 +1,6 @@
 {
   "name": "nhsuk-prototype-kit",
-  "version": "8.0.1",
+  "version": "8.6.0",
   "description": "Rapidly create HTML prototypes of NHS websites and services.",
   "main": "app.js",
  "scripts": {
@@ -10,7 +10,7 @@
   "license": "MIT",
  "dependencies": {
   "nhsuk-frontend": "^10.3.1",
-  "nhsuk-prototype-kit": "^8.0.1"
+  "nhsuk-prototype-kit": "^8.6.0"
 },
   "devDependencies": {
 },
